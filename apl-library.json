@@ -1,0 +1,20 @@
+{
+  "name": "reproject",
+  "package": "reproject",
+  "version": "1.0.0",
+  "title": "مكتبة reproject للغة APL",
+  "description": "مكتبة reproject للغة APL. كلمات عربية للغة APL تلف حزمة reproject.",
+  "entry": "reproject_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "reproject"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "reproject"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-reproject"
+}
